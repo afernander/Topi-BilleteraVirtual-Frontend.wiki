@@ -10,7 +10,7 @@
 - Los commits contendrán una breve descripción de la función agregada o corregida.
 
 
-##Condicionales
+## Condicionales
 
 IF
 * Los paréntesis y la nueva línea son siempre necesarios.
@@ -22,7 +22,7 @@ LOOPS
 
 * Siempre dejar un espacio despues de una declaracion de un loop.
 
-##Functions
+## Functions
 * El nombre de la función y () deben ir juntos.
 * Añadir un espacio después del cierre ().
 * Añadir un espacio después de la coma en los argumentos.
